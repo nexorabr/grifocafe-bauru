@@ -1,0 +1,122 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Grifo Café | Cafeteria em Bauru</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mulish:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css"><style>
+:root{--pet:#1f3836;--pet2:#152826;--cou:#6b3a22;--amb:#f0b45a;--rub:#b3262b;--cr:#f6efe4;--cr2:#ebdfcc;--m:22px}
+*{box-sizing:border-box;margin:0}html,body{overflow-x:clip}html{scroll-behavior:smooth}
+body{font:400 17px/1.55 Mulish,sans-serif;background:var(--cr);color:#2a1d16}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Rozha One',serif;font-weight:400;line-height:1.08}
+section{padding:72px var(--m)}
+.w{max-width:1100px;margin:0 auto}
+.btn{display:inline-block;background:var(--amb);color:var(--pet2);font-weight:800;padding:15px 26px;text-decoration:none;border:2px solid var(--pet2);box-shadow:4px 4px 0 var(--pet2);border-radius:2px}
+.btn.peq{padding:11px 18px;font-size:15px;box-shadow:3px 3px 0 var(--cou);border-color:var(--cou);background:var(--cr)}
+.rot{font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:var(--cou);margin-bottom:12px}
+.esc .rot{color:var(--amb)}
+.esc{background:var(--pet);color:var(--cr)}
+/* topo */
+.topo{background:var(--pet2);color:var(--cr);padding:0;display:grid;grid-template-columns:minmax(0,1fr)}
+.topo .pic{aspect-ratio:4/3.1;overflow:hidden}.topo .pic img{width:100%;height:100%;object-fit:cover}
+.topo .tx{padding:40px var(--m) 56px}
+.logo{font-weight:800;letter-spacing:.22em;font-size:13px;text-transform:uppercase;color:var(--amb);margin-bottom:18px;display:flex;align-items:center;gap:10px}
+.logo i{width:12px;height:12px;background:var(--rub);display:inline-block;transform:rotate(45deg)}
+.topo h1{font-size:clamp(40px,11vw,70px);margin-bottom:16px}
+.topo p{font-size:18px;max-width:30em;margin-bottom:26px;color:#e8dfcf}
+.fio{height:10px;background:repeating-linear-gradient(90deg,var(--rub) 0 28px,var(--amb) 28px 56px)}
+/* nota */
+.nota{background:var(--amb);padding:26px var(--m);color:var(--pet2)}
+.nota .w{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.nota b{font-family:'Rozha One';font-size:52px;line-height:1}
+.nota span{font-weight:800;max-width:22em}
+/* vitrine */
+.grade{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;margin-top:30px}
+.card{background:#fff;border:2px solid var(--cou);box-shadow:6px 6px 0 var(--cou);min-width:0}
+.card .pic{aspect-ratio:1/1;overflow:hidden}.card .pic img{width:100%;height:100%;object-fit:cover}
+.ct{padding:20px}.ct h3{font-size:27px;margin-bottom:8px}.ct p{margin-bottom:16px}
+h2{font-size:clamp(32px,8.5vw,52px);margin-bottom:12px}
+.sub{max-width:34em}
+/* salão */
+.salao .duo{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:30px}
+.salao img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.salao .pic{border:3px solid var(--amb)}
+/* frase */
+.frase{background:var(--cr2);text-align:left}
+.frase p{font-family:'Rozha One';font-size:clamp(28px,7.2vw,52px);line-height:1.2;max-width:20em}
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:28px}
+.g{overflow:hidden;aspect-ratio:1/1}.g img{width:100%;height:100%;object-fit:cover}
+.g.g2{grid-column:1/-1;aspect-ratio:16/9}
+/* depo */
+.dep{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:28px}
+blockquote{background:var(--pet2);border-left:6px solid var(--amb);padding:24px;font-size:18px;min-width:0}
+blockquote cite{display:block;margin-top:14px;font-style:normal;font-weight:800;color:var(--amb);font-size:15px}
+.est{color:var(--amb);letter-spacing:.2em;margin-bottom:8px}
+/* pedido */
+.ped{background:var(--cr2)}
+[data-pedido] fieldset{border:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:20px 0}
+[data-pedido] legend{font-weight:800;margin-bottom:10px}
+[data-pedido] fieldset label{background:#fff;border:2px solid var(--cou);padding:12px 14px;font-weight:600;display:flex;align-items:center}
+[data-pedido] label:has(input[type=checkbox]:checked){background:var(--pet);color:var(--cr);border-color:var(--pet)}
+[data-pedido] label:has(:focus-visible){outline:3px solid var(--rub);outline-offset:2px}
+[data-pedido] input[type=text]{border:2px solid var(--cou);padding:10px 12px;background:#fff;font-family:inherit;margin:8px 0 16px;border-radius:0}
+[data-msg]{background:#fff;border:2px dashed var(--cou);padding:14px;margin-bottom:18px}
+/* duvidas */
+details{border-bottom:2px solid var(--cou)}summary{font-weight:800;font-size:18px;padding:10px 0}details p{padding:0 0 18px;max-width:38em}
+/* horario */
+.hor ul{list-style:none;padding:0;margin:22px 0;max-width:26em}.hor li{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid #ffffff33}
+.hor .end{font-size:19px;margin-bottom:22px}
+footer{background:var(--pet2);color:#cfc6b6;padding:32px var(--m) 110px;font-size:14px}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:20;text-align:center;transform:translateY(170%);transition:transform .3s}
+.fixo.on{transform:none}
+@media(min-width:760px){
+ :root{--m:48px}section{padding:96px var(--m)}
+ .topo{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:640px}
+ .topo .tx{order:1;align-self:center;padding:60px var(--m)}.topo .pic{order:2;aspect-ratio:auto;height:100%}
+ .grade{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .salao .duo{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .gal{grid-template-columns:repeat(4,minmax(0,1fr))}.g.g2{grid-column:span 2;aspect-ratio:2/1}
+ .dep{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .fixo{display:none}
+}
+</style></head><body>
+<header class="topo"><div class="tx"><div class="logo" data-abre="0"><i></i>Cafeteria em Bauru</div>
+<h1 data-abre="1">Grifo Café</h1>
+<p data-abre="2">Café, pão de queijo, toast e panquecas num salão verde com sofá de couro. Escolha o que vai hoje e peça pelo WhatsApp.</p>
+<div data-abre="3"><a data-btn class="btn" href="https://wa.me/5514991950541?text=Oi%2C%20Grifo%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></div>
+<div class="pic"><img src="img/hero-toast.jpg" alt="Toast de tomate com creme sobre pão de fermentação"></div></header>
+<div class="fio"></div>
+<div class="nota"><div class="w"><b>4,6</b><span>nota no Google, com 205 avaliações de quem já passou por aqui</span></div></div>
+<section id="cardapio"><div class="w"><p class="rot">Da casa</p><h2>O que sai da cozinha</h2><p class="sub">Quatro pedidos que aparecem nas fotos do Grifo. Os valores a gente passa na conversa.</p><div class="grade"><article class="card" data-entra="foto"><div class="pic"><img src="img/v-toast.jpg" alt="Toast de tomate" loading="lazy"></div><div class="ct"><h3>Toast de tomate</h3><p>Pão de fermentação com creme, tomates e gergelim, servido em prato de cerâmica.</p><a data-btn class="btn peq" href="https://wa.me/5514991950541?text=Oi%2C%20Grifo%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20o%20toast%20de%20tomate.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/v-latte.jpg" alt="Latte em camadas" loading="lazy"></div><div class="ct"><h3>Latte em camadas</h3><p>Café, leite e espuma em camadas, no copo de vidro com pires.</p><a data-btn class="btn peq" href="https://wa.me/5514991950541?text=Oi%2C%20Grifo%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20o%20latte%20em%20camadas.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/v-pao.jpg" alt="Pão de queijo" loading="lazy"></div><div class="ct"><h3>Pão de queijo</h3><p>Servido quentinho na tigela, com geleia e creme ao lado.</p><a data-btn class="btn peq" href="https://wa.me/5514991950541?text=Oi%2C%20Grifo%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20o%20p%C3%A3o%20de%20queijo.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/v-panq.jpg" alt="Panquecas com frutas" loading="lazy"></div><div class="ct"><h3>Panquecas com frutas</h3><p>Pilha de panquecas com morango, mirtilo e açúcar de confeiteiro.</p><a data-btn class="btn peq" href="https://wa.me/5514991950541?text=Oi%2C%20Grifo%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20as%20panquecas%20com%20frutas.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div></div></section>
+<section class="esc salao"><div class="w"><p class="rot">O salão</p><h2>Um salão para ficar</h2><p class="sub">Balcão branco, pendentes pretos, parede verde e um sofá de couro para sentar com calma.</p>
+<div class="duo"><div class="pic" data-entra="foto"><div class="pic"><img src="img/salao-bar.jpg" alt="Balcão e sofá de couro do Grifo Café" loading="lazy"></div></div><div class="pic" data-entra="foto"><div class="pic"><img src="img/salao-mesas.jpg" alt="Mesas do salão do Grifo Café" loading="lazy"></div></div></div></div></section>
+<section class="frase"><div class="w"><p data-palavras>Café bem feito, mesa posta e um canto verde para ficar à vontade.</p></div></section>
+<section><div class="w"><p class="rot">De perto</p><h2>Um pouco mais da mesa</h2><div class="gal"><div class="g g0"><img src="img/g-latte.jpg" alt="" loading="lazy"></div><div class="g g1"><img src="img/g-toast.jpg" alt="" loading="lazy"></div><div class="g g2"><img src="img/g-sofa.jpg" alt="" loading="lazy"></div><div class="g g3"><img src="img/g-pao.jpg" alt="" loading="lazy"></div><div class="g g4"><img src="img/g-panq.jpg" alt="" loading="lazy"></div></div></div></section>
+<section class="esc"><div class="w"><p class="rot">No Google</p><h2>Quem deu 5 estrelas</h2><div class="dep">
+<blockquote data-entra="sobe"><div class="est">★★★★★</div>Cafeteria maravilhosa. O pão de queijo é um dos melhores que já provamos!!! O café nem se fala, uma delícia. Ambiente calmo e decoração linda. O bolo do dia quando fomos era pão de mel e estava sensacional. Recomendo a todos.<cite>Milena R., no Google</cite></blockquote>
+<blockquote data-entra="sobe"><div class="est">★★★★★</div>Experiência excelente,  lugar lindo, atendimento nota 10, café perfeito, adorei!<cite>Adriano R., no Google</cite></blockquote></div></div></section>
+<section class="ped" id="pedido"><div class="w"><p class="rot">Monte o pedido</p><h2>O que vai hoje?</h2><p class="sub">Marque o que quer. A mensagem se escreve sozinha e abre no WhatsApp.</p>
+<form data-pedido="5514991950541" data-oi="Oi, Grifo Café! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>Escolha os itens</legend><label><input type="checkbox" value="toast de tomate" checked>Toast de tomate</label><label><input type="checkbox" value="latte em camadas">Latte em camadas</label><label><input type="checkbox" value="pão de queijo">Pão de queijo</label><label><input type="checkbox" value="panquecas com frutas">Panquecas com frutas</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Grifo Café! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="btn" href="https://wa.me/5514991950541" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section><div class="w"><p class="rot">Dúvidas</p><h2>Antes de pedir</h2>
+<details><summary>Como faço o pedido?</summary><p>Marque os itens em "Monte o pedido" e toque em enviar: a mensagem abre pronta no WhatsApp do Grifo Café.</p></details>
+<details><summary>Quanto custa?</summary><p>Pergunte no WhatsApp, os valores a gente passa na conversa.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>Terça a sábado, das 9h às 18h. Domingo, das 8h30 às 12h. Segunda fechado.</p></details>
+<details><summary>Onde fica?</summary><p>R. Ignácio Alexandre Nasralla, 3-05, Jardim Amalia, Bauru - SP.</p></details></div></section>
+<section class="esc hor"><div class="w"><p class="rot">Horário e endereço</p><h2>Venha tomar um café</h2>
+<ul><li><span>Segunda</span><span>Fechado</span></li><li><span>Terça a sábado</span><span>9h às 18h</span></li><li><span>Domingo</span><span>8h30 às 12h</span></li></ul>
+<p class="end">R. Ignácio Alexandre Nasralla, 3-05<br>Jardim Amalia, Bauru - SP, 17017-260</p>
+<a data-btn class="btn" href="https://wa.me/5514991950541?text=Oi%2C%20Grifo%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Chamar no WhatsApp</a></div></section>
+<footer>Grifo Café, Bauru - SP</footer>
+<a data-btn class="btn fixo" id="fx" href="https://wa.me/5514991950541?text=Oi%2C%20Grifo%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.getElementById('fx').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script><!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
